@@ -1,0 +1,12 @@
+C:\Users\randy\OneDrive\Escritorio\JuegoCartasMemoria\JuegoCartasMemoria\obj\Debug\JuegoCartasMemoria.csproj.AssemblyReference.cache
+C:\Users\randy\OneDrive\Escritorio\JuegoCartasMemoria\JuegoCartasMemoria\obj\Debug\JuegoCartasMemoria.frmJuego.resources
+C:\Users\randy\OneDrive\Escritorio\JuegoCartasMemoria\JuegoCartasMemoria\obj\Debug\JuegoCartasMemoria.Properties.Resources.resources
+C:\Users\randy\OneDrive\Escritorio\JuegoCartasMemoria\JuegoCartasMemoria\obj\Debug\JuegoCartasMemoria.csproj.GenerateResource.cache
+C:\Users\randy\OneDrive\Escritorio\JuegoCartasMemoria\JuegoCartasMemoria\obj\Debug\JuegoCartasMemoria.csproj.CoreCompileInputs.cache
+C:\Users\randy\OneDrive\Escritorio\JuegoCartasMemoria\JuegoCartasMemoria\bin\Debug\JuegoCartasMemoria.exe.config
+C:\Users\randy\OneDrive\Escritorio\JuegoCartasMemoria\JuegoCartasMemoria\bin\Debug\JuegoCartasMemoria.exe
+C:\Users\randy\OneDrive\Escritorio\JuegoCartasMemoria\JuegoCartasMemoria\bin\Debug\JuegoCartasMemoria.pdb
+C:\Users\randy\OneDrive\Escritorio\JuegoCartasMemoria\JuegoCartasMemoria\obj\Debug\JuegoCartasMemoria.exe
+C:\Users\randy\OneDrive\Escritorio\JuegoCartasMemoria\JuegoCartasMemoria\obj\Debug\JuegoCartasMemoria.pdb
+C:\Users\randy\OneDrive\Escritorio\JuegoCartasMemoria\JuegoCartasMemoria\obj\Debug\JuegoCartasMemoria.frmMenuPrincipal.resources
+C:\Users\randy\OneDrive\Escritorio\JuegoCartasMemoria\JuegoCartasMemoria\obj\Debug\JuegoCartasMemoria.frmReglas.resources
